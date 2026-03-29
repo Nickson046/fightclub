@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FIGHT NIGHT — Sports Events Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav-logo">FIGHTNIGHT</div>
+    <div class="nav-links">
+      <a href="#featured">Main Event</a>
+      <a href="#events">Schedule</a>
+      <a href="#tickets">Tickets</a>
+      <a href="#highlights">Highlights</a>
+    </div>
+    <a href="#tickets" class="nav-cta">Get Tickets</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#featured" class="mobile-link">Main Event</a>
+    <a href="#events" class="mobile-link">Schedule</a>
+    <a href="#tickets" class="mobile-link">Tickets</a>
+    <a href="#highlights" class="mobile-link">Highlights</a>
+    <a href="#tickets" class="mobile-link cta-link">Get Tickets</a>
+  </div>
+
+  <!-- 1. HERO — SLIDESHOW -->
+  <section class="hero" id="hero">
+    <div class="slideshow" id="slideshow">
+      <div class="slide active" style="background-image:url('mma.jpeg')"></div>
+      <div class="slide" style="background-image:url('boxing.jpeg')"></div>
+      <div class="slide" style="background-image:url('fightlcub.jpeg')"></div>
+      <div class="slide" style="background-image:url('boxing1.jpeg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="slide-dots" id="slideDots">
+      <button class="dot active" data-index="0"></button>
+      <button class="dot" data-index="1"></button>
+      <button class="dot" data-index="2"></button>
+      <button class="dot" data-index="3"></button>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Season 2026 — Live Events</div>
+      <h1 class="hero-title">UPCOMING<br/>FIGHT NIGHTS</h1>
+      <p class="hero-sub">World-class boxing, MMA and sports events. Live. Raw. Unforgettable.</p>
+      <div class="hero-actions">
+        <a href="#featured" class="btn-primary">View Main Event</a>
+        <a href="#events" class="btn-ghost">Browse Schedule</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">Scroll Down</div>
+  </section>
+
+  <!-- 2. FEATURED EVENT -->
+  <section class="featured" id="featured">
+    <div class="section-bg" style="background-image:url('https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?w=1600&q=80')"></div>
+    <div class="section-bg-overlay"></div>
+    <div class="section-inner">
+      <div class="section-label">Main Event</div>
+      <h2 class="section-title">THE MAIN EVENT</h2>
+      <div class="fight-card">
+        <div class="fighter fighter--red">
+          <div class="fighter-record">32W · 4L · 1D</div>
+          <div class="fighter-name">MARCUS<br/>"THE STORM"<br/>VEGA</div>
+          <div class="fighter-country">Mexico</div>
+          <img src="https://images.unsplash.com/photo-1544919982-b61976f0ba43?w=500&q=80" alt="Marcus Vega" class="fighter-img"/>
+        </div>
+        <div class="fight-meta">
+          <div class="vs-text">VS</div>
+          <div class="fight-info">
+            <div class="fight-detail"><span class="detail-label">Date</span><span>July 19, 2026</span></div>
+            <div class="fight-detail"><span class="detail-label">Venue</span><span>Madison Square Garden, NYC</span></div>
+            <div class="fight-detail"><span class="detail-label">Title</span><span>WBC Heavyweight — 12 Rounds</span></div>
+          </div>
+          <div class="countdown-wrap">
+            <div class="countdown-label">Fight Starts In</div>
+            <div class="countdown" id="countdown">
+              <div class="cd-block"><span class="cd-num" id="cd-days">00</span><span class="cd-unit">Days</span></div>
+              <div class="cd-sep">:</div>
+              <div class="cd-block"><span class="cd-num" id="cd-hours">00</span><span class="cd-unit">Hrs</span></div>
+              <div class="cd-sep">:</div>
+              <div class="cd-block"><span class="cd-num" id="cd-mins">00</span><span class="cd-unit">Min</span></div>
+              <div class="cd-sep">:</div>
+              <div class="cd-block"><span class="cd-num" id="cd-secs">00</span><span class="cd-unit">Sec</span></div>
+            </div>
+          </div>
+          <a href="#tickets" class="btn-primary btn-full">Get Fight Tickets</a>
+        </div>
+        <div class="fighter fighter--blue">
+          <div class="fighter-record">28W · 2L · 0D</div>
+          <div class="fighter-name">DARIUS<br/>"IRON FIST"<br/>COLE</div>
+          <div class="fighter-country">USA</div>
+          <img src="https://images.unsplash.com/photo-1515238152791-8216bfdf89a7?w=500&q=80" alt="Darius Cole" class="fighter-img"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. UPCOMING EVENTS -->
+  <section class="events" id="events">
+    <div class="section-bg" style="background-image:url('https://images.unsplash.com/photo-1580748141549-71748dbe0bdc?w=1600&q=80')"></div>
+    <div class="section-bg-overlay dark"></div>
+    <div class="section-inner">
+      <div class="section-label">Schedule</div>
+      <h2 class="section-title">UPCOMING EVENTS</h2>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Events</button>
+        <button class="filter-btn" data-filter="boxing">Boxing</button>
+        <button class="filter-btn" data-filter="mma">MMA</button>
+        <button class="filter-btn" data-filter="nba">NBA</button>
+        <button class="filter-btn" data-filter="football">Football</button>
+      </div>
+      <div class="events-grid" id="eventsGrid"></div>
+    </div>
+  </section>
+
+  <!-- 4. TICKETS -->
+  <section class="tickets" id="tickets">
+    <div class="section-bg" style="background-image:url('https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1600&q=80')"></div>
+    <div class="section-bg-overlay"></div>
+    <div class="section-inner">
+      <div class="section-label">Get In</div>
+      <h2 class="section-title">CHOOSE YOUR SEAT</h2>
+      <div class="tickets-grid">
+        <div class="ticket-card">
+          <div class="ticket-tier">General</div>
+          <div class="ticket-price">$89<span>/person</span></div>
+          <ul class="ticket-perks">
+            <li class="perk-yes">General Admission</li>
+            <li class="perk-yes">Event Program</li>
+            <li class="perk-yes">Live Arena Access</li>
+            <li class="perk-no">Ringside</li>
+            <li class="perk-no">Meet &amp; Greet</li>
+          </ul>
+          <button class="btn-ghost btn-full ticket-buy" data-tier="General">Buy Now</button>
+        </div>
+        <div class="ticket-card ticket-card--featured">
+          <div class="ticket-badge">Best Value</div>
+          <div class="ticket-tier">Standard</div>
+          <div class="ticket-price">$179<span>/person</span></div>
+          <ul class="ticket-perks">
+            <li class="perk-yes">Reserved Seating</li>
+            <li class="perk-yes">Event Program</li>
+            <li class="perk-yes">Live Arena Access</li>
+            <li class="perk-yes">Pre-Fight Show</li>
+            <li class="perk-no">Meet &amp; Greet</li>
+          </ul>
+          <button class="btn-primary btn-full ticket-buy" data-tier="Standard">Buy Now</button>
+        </div>
+        <div class="ticket-card ticket-card--vip">
+          <div class="ticket-tier">VIP</div>
+          <div class="ticket-price">$449<span>/person</span></div>
+          <ul class="ticket-perks">
+            <li class="perk-yes">Ringside Seats</li>
+            <li class="perk-yes">Open Bar Access</li>
+            <li class="perk-yes">Exclusive Lounge</li>
+            <li class="perk-yes">Pre-Fight Show</li>
+            <li class="perk-yes">Fighter Meet &amp; Greet</li>
+          </ul>
+          <button class="btn-ghost btn-full ticket-buy" data-tier="VIP">Buy Now</button>
+        </div>
+      </div>
+    </div>
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal" id="modal">
+        <button class="modal-close" id="modalClose">&#x2715;</button>
+        <h3 class="modal-title">You're In!</h3>
+        <p class="modal-body" id="modalBody">Your ticket request has been received.<br/>Check your email for confirmation.</p>
+        <button class="btn-primary" id="modalOk">Awesome</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. HIGHLIGHTS -->
+  <section class="highlights" id="highlights">
+    <div class="section-bg" style="background-image:url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1600&q=80')"></div>
+    <div class="section-bg-overlay dark"></div>
+    <div class="section-inner">
+      <div class="section-label">Highlights</div>
+      <h2 class="section-title">PROMO REEL</h2>
+      <div class="video-wrap">
+        <iframe src="https://youtube.com/shorts/Gt5E3QGk7wY?si=awNaYDaAVZNyPqVE"
+          title="Fight Night Promo" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. NEWSLETTER -->
+  <section class="newsletter" id="newsletter">
+    <div class="section-bg" style="background-image:url('https://images.unsplash.com/photo-1504211685430-26ed500d1f07?w=1600&q=80')"></div>
+    <div class="section-bg-overlay"></div>
+    <div class="section-inner">
+      <div class="newsletter-inner">
+        <div class="newsletter-left">
+          <div class="section-label">Stay In The Loop</div>
+          <h2 class="newsletter-title">NEVER MISS<br/>A FIGHT</h2>
+          <p>Get notified about upcoming events, exclusive early-bird tickets, and behind-the-scenes content.</p>
+        </div>
+        <div class="newsletter-right">
+          <form class="newsletter-form" id="newsletterForm">
+            <div class="form-row">
+              <input type="text" placeholder="Your Name" class="form-input" id="nlName" required/>
+              <input type="email" placeholder="Email Address" class="form-input" id="nlEmail" required/>
+            </div>
+            <div class="form-row form-row--check">
+              <label class="check-label"><input type="checkbox" id="nlBoxing" checked/> Boxing</label>
+              <label class="check-label"><input type="checkbox" id="nlMMA" checked/> MMA</label>
+              <label class="check-label"><input type="checkbox" id="nlNBA"/> NBA</label>
+              <label class="check-label"><input type="checkbox" id="nlFootball"/> Football</label>
+            </div>
+            <button type="submit" class="btn-primary btn-full">Subscribe — It's Free</button>
+            <p class="form-disclaimer">No spam. Unsubscribe anytime.</p>
+          </form>
+          <div class="nl-success" id="nlSuccess" style="display:none">
+            <div class="nl-check">&#10003;</div>
+            <strong>You're on the list!</strong>
+            <p>We'll notify you before every major event.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">FIGHTNIGHT</div>
+    <div class="footer-links">
+      <a href="#">About</a>
+      <a href="#">Privacy</a>
+      <a href="#">Contact</a>
+      <a href="#">Press</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 FightNight Events. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
